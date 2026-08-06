@@ -29,7 +29,7 @@ function galleryImagePath(folder: string, index: number) {
 }
 
 const folderTitles: Record<string, string> = {
-  fire: 'What the Fire Could Take Away',
+  fire: 'What the Fire Could not Take',
   galamsey: 'Stop Galamsey Now',
   clock: 'Street Photography',
   events: 'Special Events',
@@ -58,7 +58,7 @@ function buildProjectImages(folder: string, count: number) {
 const projectMeta: Omit<Project, 'images'>[] = [
   {
     id: 'fire',
-    title: 'What the Fire Could Take Away',
+    title: 'What the Fire Could not Take',
     cover: '/images/fire/main.jpg',
     categories: ['Documentary', 'Photography'],
   },
@@ -213,7 +213,7 @@ His images aim to honour subjects with honesty and care — preserving memory, m
     },
     {
       id: 'fire-story',
-      title: 'What the Fire Could Take Away',
+      title: 'What the Fire Could not Take',
       excerpt:
         'Frontline images from fire response work — moments of urgency, resilience, and the people who stand between disaster and recovery.',
       image: '/images/fire/main.jpg',
