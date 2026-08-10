@@ -32,7 +32,14 @@ export function mergeWithDefaults(saved: Partial<SiteContent> | null): SiteConte
       ]
       return [...new Set(merged.map((c) => c.trim()).filter(Boolean))]
     })(),
-    portraitImage: { ...defaultContent.portraitImage, ...saved.portraitImage },
+    portraitImage: (() => {
+      const merged = { ...defaultContent.portraitImage, ...saved.portraitImage }
+      // Old default shared the about-page file; move homepage to the new portrait.
+      if (merged.src === '/images/EK.jpg') {
+        return { ...merged, src: defaultContent.portraitImage.src }
+      }
+      return merged
+    })(),
     projects: (saved.projects ?? defaultContent.projects).map((project) => {
       const fallback = defaultContent.projects.find((p) => p.id === project.id)
       return {
