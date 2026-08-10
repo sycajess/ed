@@ -192,7 +192,7 @@ His images aim to honour subjects with honesty and care — preserving memory, m
   ],
   projectCategories: ['Documentary', 'Photography', 'Inspiration'],
   portraitImage: {
-    src: '/images/EK.jpg',
+    src: '/images/EK-home.jpg',
     alt: 'Ekow Daniels — Photographer & Visual Storyteller',
   },
   projects: buildDefaultProjects(),
